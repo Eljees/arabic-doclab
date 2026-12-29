@@ -1,0 +1,4 @@
+{"name":"arabic-doclab","version":"0.1.0","description":"Arabic DocLab: the open toolkit for Arabic document intelligence — RTL, OCR evaluation, PDF privacy, Egyptian normalization. Zero dependencies.",
+"license":"MIT","type":"module","bin":{"doclab":"bin/doclab.js"},"main":"src/index.js",
+"scripts":{"test":"node --test test/pipeline.test.mjs","demo":"node examples/demo.mjs","bench":"node benchmarks/run.mjs"},
+"keywords":["arabic","rtl","ocr","pdf","document-ai","egyptian-arabic","zero-dependency"],"engines":{"node":">=18"}}
