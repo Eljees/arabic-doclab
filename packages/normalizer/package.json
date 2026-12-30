@@ -1,1 +1,7 @@
-{"name":"@arabic-doclab/normalizer","version":"0.1.0","license":"MIT","main":"src/index.js"}
+{
+  "name": "@arabic-doclab/normalizer",
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "src/index.js",
+  "type": "module"
+}
